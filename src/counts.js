@@ -51,8 +51,9 @@ export function countSpeech(t) {
 }
 
 export function countHint(t, tries) {
-  const word = t.answerKind === 'num' ? 'siffran' : 'stenen med';
-  if (tries >= 3) return `Det är ${t.answer}. Hitta ${word} ${t.answer}!`;
+  if (tries >= 3) return t.answerKind === 'num'
+    ? `Det är ${t.answer}. Hitta siffran ${t.answer}!`
+    : `Det är ${t.answer}. Hitta stenen med ${t.answer} ${t.answer === 1 ? 'prick' : 'prickar'}!`;
   if (tries === 2) return 'Peka och räkna långsamt: ett, två, tre … Jämför med stenarna.';
   return 'Nästan! Räkna en gång till.';
 }

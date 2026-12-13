@@ -62,8 +62,11 @@ function makeMatchTask(level, previous) {
   let symbol;
   let color;
   let guard = 0;
+  // Spegelvänd-nivåerna lovar en spegelvänd sten, så där väljs bara symboler där
+  // spegelvändningen syns (annars blev nivån samma som Samma färg).
+  const pool = heat >= 2 ? SYMBOLS.filter((s) => s.chiral) : SYMBOLS;
   do {
-    symbol = pick(SYMBOLS);
+    symbol = pick(pool);
     color = pick(MATCH_COLORS);
     guard++;
   } while (

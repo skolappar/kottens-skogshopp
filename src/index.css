@@ -221,7 +221,7 @@ button:focus-visible {
 .how-stone .stone-svg { width: 100%; height: auto; }
 .how-stone .symbol-svg { position: absolute; width: 55%; }
 .how-grodan { width: 44px; height: auto; }
-.how-treasure { width: 30px; height: auto; }
+.how-art .how-treasure { width: 30px; height: auto; flex: none; }
 .how-arrow { font-weight: 800; color: var(--ink-soft); }
 .how-text { flex: 1 1 160px; min-width: 0; }
 

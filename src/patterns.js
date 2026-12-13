@@ -7,7 +7,7 @@ export const PATTERN_LEVELS = [
   { id: 'p1', track: 'pattern', name: 'Vartannat', info: 'löv, blomma, löv …', shape: 'AB', colors: 1 },
   { id: 'p2', track: 'pattern', name: 'Dubbla', info: 'löv, löv, blomma …', shape: 'AAB', colors: 1 },
   { id: 'p3', track: 'pattern', name: 'Tre sorter', info: 'löv, blomma, bär …', shape: 'ABC', colors: 2 },
-  { id: 'p4', track: 'pattern', name: 'Fyra sorters bär', info: 'löv, blomma, bär …', colors: 3, shape: 'ABCD' },
+  { id: 'p4', track: 'pattern', name: 'Fyra sorter', info: 'löv, blomma, bär, fjäder …', colors: 3, shape: 'ABCD' },
 ];
 
 const RULES = { AB: [0, 1], AAB: [0, 0, 1], ABB: [0, 1, 1], ABC: [0, 1, 2], ABCD: [0, 1, 2, 3] };
